@@ -1,4 +1,4 @@
-The wee dot project is simple. It is all about kindness.
+The wee dot project [weedot.org](weedot.org) is simple. It is all about kindness.
 
 <img src="weedot.png" alt="The Wee Dot Project" width="200"/>
 
