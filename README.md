@@ -1,5 +1,3 @@
-# The Wee Dot Project
-
 The wee dot project is simple. It is all about kindness.
 
 The term "wee dot" is a scottish term for "small dot" and represents the fact that even the smallest act of kindness from anyone, no matter how small, can make a big difference to the recipient.
