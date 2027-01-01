@@ -1,5 +1,3 @@
-![The Wee Dot project](weedot.png)
-
 # The Wee Dot Project
 
 The wee dot project is simple. It is all about kindness.
@@ -13,3 +11,5 @@ No subscriptions, no money, no emails, just kindness.
 Do what you can, and show your support with a wee blue dot.
 
 Thank You for being kind.
+
+<img src="weedot.png" alt="The Wee Dot Project" width="200"/>
